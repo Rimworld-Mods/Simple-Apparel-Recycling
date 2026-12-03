@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-	<RecipeDef ParentName="SimpleRecycleApparel">
+	<!-- <RecipeDef ParentName="SimpleRecycleApparel">
 		<defName>BulkRecycleApparel</defName>
 		<label>recycle apparel x4</label>
 		<ingredients Inherit="False">
@@ -15,10 +15,8 @@
 				<count>4</count>
 			</li>
 		</ingredients>
-		<skillRequirements Inherit="False">
-			<Crafting>12</Crafting>
-		</skillRequirements>
-	</RecipeDef>
+		<workAmount>5200</workAmount>
+	</RecipeDef> -->
 
 	<RecipeDef Name="SimpleRecycleApparel">
 		<defName>SimpleRecycleApparel</defName>
